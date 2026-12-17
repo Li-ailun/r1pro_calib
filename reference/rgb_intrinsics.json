@@ -1,0 +1,123 @@
+{
+  "coefficient_order": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "k3"
+  ],
+  "cameras": {
+    "head": {
+      "source": {
+        "topic": "/hdas/camera_head/left_raw/image_raw_color/compressed",
+        "frame_id": "",
+        "size": [
+          1920,
+          1080
+        ]
+      },
+      "model": "pinhole",
+      "origin": "/opt/galaxea/body/stereo_calib_results.yaml, left_mtx + left_dist",
+      "provenance": "user_confirmed_prior_self_calibration",
+      "status": "candidate_only_model_assumed_check_edges_with_raw_images",
+      "K": [
+        [
+          1030.5643084426483,
+          0.0,
+          961.1691158141804
+        ],
+        [
+          0.0,
+          1028.8633230454052,
+          557.8390362306095
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        -0.34584557939918537,
+        0.11736337796331132,
+        -0.0007539094651820867,
+        0.0014419532595644417,
+        -0.018956506934315463
+      ]
+    },
+    "left": {
+      "source": {
+        "topic": "/hdas/camera_wrist_left/color/image_raw/compressed",
+        "frame_id": "/hdas/camera_wrist_left_color_optical_frame",
+        "size": [
+          640,
+          480
+        ]
+      },
+      "model": "pinhole",
+      "origin": "/hdas/camera_wrist_left/color/camera_info",
+      "status": "read_from_color_camera_info_not_independently_validated",
+      "K": [
+        [
+          434.6993713378906,
+          0,
+          319.8103942871094
+        ],
+        [
+          0,
+          434.0400085449219,
+          242.3983612060547
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "D": [
+        -0.05435005947947502,
+        0.06150149926543236,
+        -0.000520065485034138,
+        0.0003689120931085199,
+        -0.02068299613893032
+      ]
+    },
+    "right": {
+      "source": {
+        "topic": "/hdas/camera_wrist_right/color/image_raw/compressed",
+        "frame_id": "/hdas/camera_wrist_right_color_optical_frame",
+        "size": [
+          640,
+          480
+        ]
+      },
+      "model": "pinhole",
+      "origin": "/hdas/camera_wrist_right/color/camera_info",
+      "status": "read_from_color_camera_info_not_independently_validated",
+      "K": [
+        [
+          433.8370361328125,
+          0,
+          316.4552001953125
+        ],
+        [
+          0,
+          433.1731262207031,
+          235.986083984375
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "D": [
+        -0.053863249719142914,
+        0.06084795668721199,
+        3.7389509088825434e-05,
+        0.000265073380433023,
+        -0.020390620455145836
+      ]
+    }
+  }
+}

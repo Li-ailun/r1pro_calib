@@ -1,0 +1,58 @@
+# 原始图像、深度图、关节反馈和解压后的演示数据
+/data/
+/demo/
+*.npy
+*.npz
+
+# 求解和验收输出。保留目录中的分析脚本与复核说明。
+/results/**
+!/results/**/
+!/results/**/*.py
+/validation/**
+!/validation/**/
+!/validation/**/*.py
+!/validation/**/*.md
+!/validation/head_20261215_01_review/input.json
+
+# 正式参数保留在 readme/calib_result/，排除重复压缩包和个人进度笔记
+/readme/calib_result.zip
+/readme/进度*.md
+/data*.zip
+/results*.zip
+/validation*.zip
+
+# ROS 2、colcon 和录包
+/build/
+/install/
+/log/
+rosbag2_*/
+*.bag
+*.db3
+*.mcap
+*.log
+
+# Python 环境、缓存和测试输出
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+/dist/
+.coverage
+.coverage.*
+htmlcov/
+
+# 本地配置、编辑器和临时文件
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*~

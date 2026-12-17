@@ -1,0 +1,8 @@
+{
+  "type": "charuco",
+  "cols": 9,
+  "rows": 7,
+  "square_mm": 27,
+  "marker_mm": 20,
+  "dictionary": "DICT_5X5_100"
+}

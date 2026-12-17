@@ -1,0 +1,226 @@
+{
+  "cameras": {
+    "head": {
+      "rgb_topic": "/hdas/camera_head/left_raw/image_raw_color/compressed",
+      "compressed": true,
+      "link": "torso_link4",
+      "link_to_camera": [
+        0.053632623636080505,
+        0.057819112722006655,
+        0.481111152673177,
+        0.4292369874465216,
+        -0.5617606060742866,
+        0.5631096237909247,
+        -0.42788804805103886
+      ],
+      "calibration_source": "GP600 head_20261215_01/20261215_213827_907477, torso_link4 from rectified left",
+      "depth_near_m": 0.3,
+      "depth_far_m": 6.0,
+      "stereo": {
+        "right_rgb_topic": "/hdas/camera_head/right_raw/image_raw_color/compressed",
+        "rectified_frame_id": "head_stereo_rectified_left_optical",
+        "inference_size": "train",
+        "calibration": {
+          "raw_size": [
+            1920,
+            1080
+          ],
+          "rect_size": [
+            960,
+            540
+          ],
+          "raw_distortion_model": "opencv_fisheye",
+          "raw_K_left": [
+            [
+              1015.2638977870769,
+              0.0,
+              959.0558613092537
+            ],
+            [
+              0.0,
+              1015.1175732860071,
+              541.1699904704082
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "raw_D_left": [
+            -0.0630327043177102,
+            0.0010982357122734025,
+            -0.01663883104011588,
+            0.009363906677333118
+          ],
+          "raw_K_right": [
+            [
+              1012.2396271858498,
+              0.0,
+              958.0225252861098
+            ],
+            [
+              0.0,
+              1012.1777635735133,
+              540.7136948209852
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "raw_D_right": [
+            -0.05859518835466962,
+            -0.017547521707074427,
+            0.011067366235743068,
+            -0.005406182690756701
+          ],
+          "R1": [
+            [
+              0.9999399602753286,
+              -0.008997884370133586,
+              -0.006254112361959908
+            ],
+            [
+              0.009012584813702483,
+              0.9999566798167903,
+              0.0023263286003644724
+            ],
+            [
+              0.006232909396913559,
+              -0.002382554646332403,
+              0.9999777368890805
+            ]
+          ],
+          "R2": [
+            [
+              0.9999229768662236,
+              -0.011893729847565484,
+              0.003546762651042216
+            ],
+            [
+              0.011902047811201489,
+              0.9999264455119229,
+              -0.002333414620531321
+            ],
+            [
+              -0.0035187487676121296,
+              0.0023754486322725334,
+              0.999990987784843
+            ]
+          ],
+          "P1": [
+            [
+              447.06861809302984,
+              0.0,
+              479.19694999811,
+              0.0
+            ],
+            [
+              0.0,
+              447.06861809302984,
+              270.39238517553844,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "P2": [
+            [
+              447.06861809302984,
+              0.0,
+              479.19694999811,
+              -53.60720112182829
+            ],
+            [
+              0.0,
+              447.06861809302984,
+              270.39238517553844,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "baseline_m": 0.11990821755839112
+        }
+      }
+    },
+    "left_wrist": {
+      "rgb_topic": "/hdas/camera_wrist_left/color/image_raw/compressed",
+      "compressed": true,
+      "depth_topic": "/hdas/camera_wrist_left/aligned_depth_to_color/image_raw",
+      "compressed_depth": false,
+      "optical_frame_id": "/hdas/camera_wrist_left_color_optical_frame",
+      "link": "left_gripper_link",
+      "link_to_camera": [
+        0.07030550198945126,
+        0.00967693013582362,
+        0.014360923403087492,
+        0.24537778911948194,
+        0.6577700448079862,
+        -0.6673975056176901,
+        -0.24841271757987776
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 394.66438835583097,
+        "fy": 394.57291246323695,
+        "cx": 320.0071148075231,
+        "cy": 241.51094419650715
+      },
+      "calibration_source": "calib_result 2026-12-15 wrist_left, rigid, rectified RGB with registered depth",
+      "raw_distortion_model": "opencv_plumb_bob",
+      "raw_D": [
+        -0.05608970346128552,
+        0.07370492419252407,
+        -0.00034216452379258586,
+        6.715387873467205e-05,
+        -0.03634251450914405
+      ]
+    },
+    "right_wrist": {
+      "rgb_topic": "/hdas/camera_wrist_right/color/image_raw/compressed",
+      "compressed": true,
+      "depth_topic": "/hdas/camera_wrist_right/aligned_depth_to_color/image_raw",
+      "compressed_depth": false,
+      "optical_frame_id": "/hdas/camera_wrist_right_color_optical_frame",
+      "link": "right_gripper_link",
+      "link_to_camera": [
+        0.0655895797975045,
+        0.011760177119829423,
+        0.011690081267526213,
+        0.23947420092533037,
+        0.668254567084902,
+        -0.6577456502591469,
+        -0.2519099049789755
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 393.8906415891605,
+        "fy": 393.74115688917215,
+        "cx": 317.0681148903318,
+        "cy": 235.63672660695156
+      },
+      "calibration_source": "calib_result 2026-12-15 wrist_right, rigid, rectified RGB with registered depth",
+      "raw_distortion_model": "opencv_plumb_bob",
+      "raw_D": [
+        -0.056097476839100324,
+        0.07321947737491843,
+        -3.140726058995956e-05,
+        0.0006749753300323,
+        -0.0363763484227348
+      ]
+    }
+  }
+}

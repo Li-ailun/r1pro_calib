@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-14",
+  "source": "ROS 2 decoded color JPEG size, wrist color CameraInfo. No head CameraInfo received.",
+  "cameras": {
+    "head": {
+      "topic": "/hdas/camera_head/left_raw/image_raw_color/compressed",
+      "frame_id": "",
+      "size": [
+        1920,
+        1080
+      ],
+      "stamp_ns": "1797230266209073634"
+    },
+    "left": {
+      "topic": "/hdas/camera_wrist_left/color/image_raw/compressed",
+      "frame_id": "/hdas/camera_wrist_left_color_optical_frame",
+      "size": [
+        640,
+        480
+      ],
+      "stamp_ns": "1797230266173395264",
+      "color_info": {
+        "topic": "/hdas/camera_wrist_left/color/camera_info",
+        "stamp_ns": "1797230266706760742",
+        "distortion_model": "plumb_bob",
+        "K": [
+          [
+            434.6993713378906,
+            0,
+            319.8103942871094
+          ],
+          [
+            0,
+            434.0400085449219,
+            242.3983612060547
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          -0.05435005947947502,
+          0.06150149926543236,
+          -0.000520065485034138,
+          0.0003689120931085199,
+          -0.02068299613893032
+        ]
+      }
+    },
+    "right": {
+      "topic": "/hdas/camera_wrist_right/color/image_raw/compressed",
+      "frame_id": "/hdas/camera_wrist_right_color_optical_frame",
+      "size": [
+        640,
+        480
+      ],
+      "stamp_ns": "1797230266213111816",
+      "color_info": {
+        "topic": "/hdas/camera_wrist_right/color/camera_info",
+        "stamp_ns": "1797230266213111816",
+        "distortion_model": "plumb_bob",
+        "K": [
+          [
+            433.8370361328125,
+            0,
+            316.4552001953125
+          ],
+          [
+            0,
+            433.1731262207031,
+            235.986083984375
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          -0.053863249719142914,
+          0.06084795668721199,
+          0.000037389509088825434,
+          0.000265073380433023,
+          -0.020390620455145836
+        ]
+      }
+    }
+  }
+}
